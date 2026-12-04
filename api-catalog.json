@@ -1,0 +1,19 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://koyehwipgqnoddfsvufj.supabase.co/rest/v1/",
+      "service-desc": [
+        {
+          "href": "../openapi.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "../llms.txt",
+          "type": "text/plain"
+        }
+      ]
+    }
+  ]
+}
